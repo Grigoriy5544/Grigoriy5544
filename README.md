@@ -1,49 +1,71 @@
-Hi 👋 My name is Grigoriy
-=========================
+<h1 align="center">Hi, I'm Grigoriy 👋</h1>
 
-Full Stack Web Developer
-------------------------
-
-Hi, I'm a novice developer, my training started about a year ago, then I studied HTML, CSS, about a year ago I studied JS and a little PHP. Recently, after learning JavaScript, I started learning css frameworks like Bootstrap, but still settled on Tailwind. After that, I recently started studying the React library. I've also been learning Python for over a year now and will most likely start learning Django soon.
-
-* 🌍  I'm based in Russia
-* 🖥️  See my portfolio at [grigoriy5544](http://grigoriy5544.github.io/)
-* 🧠  I'm learning React
-
-### Skills
-
-
-<p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-<a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-<a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a>
-<a href="https://webpack.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webpack-colored.svg" width="36" height="36" alt="Webpack" /></a>
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored.svg" width="36" height="36" alt="Django" /></a>
-<a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a>
-<a href="https://www.adobe.com/uk/products/aftereffects.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aftereffects-colored.svg" width="36" height="36" alt="After Effects" /></a>
-<a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" /></a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" width="36" height="36" alt="NestJS" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a>
+<p align="center">
+  <strong>AI Software Engineering Student @ MEPhI</strong><br>
+  Machine Learning · Agentic AI · Computer Vision · Mathematical Optimization
 </p>
 
+<p align="center">
+  <a href="https://github.com/Grigoriy5544?tab=repositories">Repositories</a> ·
+  <a href="https://grigoriy5544.github.io/">Earlier web development portfolio</a>
+</p>
 
-### Socials
+## About me
 
-<p align="left"> <a href="https://discord.com/users/Grigoriy5544#9613" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /></a> <a href="https://www.github.com/Grigoriy5544" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a></p>
+I'm studying AI Software Engineering at the National Research Nuclear University MEPhI. I enjoy applying mathematics and algorithms to practical engineering problems, from training computer vision models to building multi-agent systems and experimenting with optimization algorithms.
 
-### Badges
+My current focus is on machine learning, LLM applications, mathematical reasoning and reproducible experiments. I also have a background in full-stack web development.
 
-<b>My GitHub Stats</b>
+## Selected projects
 
-<a href="http://www.github.com/Grigoriy5544"><img src="https://github-readme-stats.vercel.app/api?username=Grigoriy5544&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Grigoriy5544's GitHub stats" /></a>
+| Project | Overview |
+| :--- | :--- |
+| **Agentic Truth** | University team project exploring multi-agent mathematical reasoning and proof checking with LLMs, RAG, LangGraph, FastAPI and Next.js. |
+| [**Fruit Detection · Computer Vision Hackathon**](https://github.com/Grigoriy5544/hakaton) | Fine-tuned YOLO11s for four fruit classes. My contribution: dataset preparation, model training, evaluation and batch inference. [Model weights and release](https://github.com/Grigoriy5544/hakaton/releases/tag/fruit-yolo11s-v2.1). |
+| [**Swarm Intelligence · Graph Coloring**](https://github.com/Grigoriy5544/rojeviy) | Compared PSO and genetic algorithm variants with First Fit on a CG:SHOP 2022 instance (3,499 segments). The best solution uses 37 conflict-free colors after additional local search; optimality is not proven. |
+| [**Algorithms & Data Structures in C**](https://github.com/Grigoriy5544/laba3) | Linked queue implementation, selection sort and Hoare-style quicksort, with file I/O and performance benchmarks. |
 
-<a href="https://github.com/Grigoriy5544" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Grigoriy5544&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+## Tech stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**AI & machine learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![YOLO11](https://img.shields.io/badge/YOLO11-111F68?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+
+**Application development & tools**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Areas of interest
+
+- Large language models, RAG and multi-agent systems
+- Automated mathematical reasoning and proof verification
+- Computer vision and deep learning
+- Swarm intelligence and evolutionary computing
+- Combinatorial optimization and algorithm design
+
+## GitHub activity
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Grigoriy5544&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Grigoriy5544&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Languages in public repositories" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Grigoriy5544?tab=repositories">Explore my repositories</a>
+</p>
